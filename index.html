@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070d18">
+  <title>Animated Neon Embossed Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Animated Neon embossed login</h1>
+    <section class="universe">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="neon-ring" aria-hidden="true"></div>
+      <div class="login-card">
+        <form id="loginForm" class="auth-form active">
+          <h2>WELCOME</h2>
+          <p class="subtitle">Login to your account</p>
+          <label class="field floating">
+            <span>Email Address</span>
+            <input id="loginEmail" type="email" placeholder="Email Address" autocomplete="email" required>
+          </label>
+          <label class="field password-field">
+            <input id="loginPassword" type="password" placeholder="Password" autocomplete="current-password" required>
+            <button class="eye" type="button" data-toggle="loginPassword" aria-label="Show password">◉</button>
+          </label>
+          <div class="options">
+            <label><input type="checkbox"> <span>Remember me</span></label>
+            <a href="#" id="forgot">Forgot?</a>
+          </div>
+          <button class="main-button" type="submit">LOGIN</button>
+          <p class="switch">Don't have an account? <button type="button" data-screen="signup">Sign Up</button></p>
+        </form>
+
+        <form id="signupForm" class="auth-form">
+          <h2>SIGN UP</h2>
+          <p class="subtitle">Create your new account</p>
+          <label class="field">
+            <input id="fullName" type="text" placeholder="Full Name" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <input id="signupEmail" type="email" placeholder="Email Address" autocomplete="email" required>
+          </label>
+          <label class="field password-field">
+            <input id="signupPassword" type="password" placeholder="Password" minlength="6" autocomplete="new-password" required>
+            <button class="eye" type="button" data-toggle="signupPassword" aria-label="Show password">◉</button>
+          </label>
+          <label class="field password-field">
+            <input id="confirmPassword" type="password" placeholder="Confirm Password" minlength="6" autocomplete="new-password" required>
+            <button class="eye" type="button" data-toggle="confirmPassword" aria-label="Show confirm password">◉</button>
+          </label>
+          <p class="form-message" id="signupMessage" role="alert"></p>
+          <button class="main-button" type="submit">CREATE ACCOUNT</button>
+          <p class="switch">Already have an account? <button type="button" data-screen="login">Login</button></p>
+        </form>
+        <div class="toast" id="toast" role="status"></div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
